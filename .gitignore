@@ -34,3 +34,6 @@ build/
 
 ### Eclipse / VS Code Java ###
 bin/
+
+### Variables de entorno ###
+.env
